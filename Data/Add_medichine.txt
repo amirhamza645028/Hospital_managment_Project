@@ -1,0 +1,8 @@
+001 -- Name: Tufnil-10 -> Price: 10tk -> Pices: 10pc
+
+002 -- Name: hammmza -> Price: 20 -> Pices: 20pc
+003 -- Name: Fexo-120 -> Price: 10tk -> Pices: 10pc
+004 -- Name: Tufnil-10 -> Price: 10tk -> Pices: 10pc
+004 -- Name: napadx -> Price: 20 -> Pices: 2pc
+005 -- Name: Fexo-60 -> Price: 40tk -> Pices: 10pc
+005 -- Name: napaa -> Price: 20tk -> Pices: 2p

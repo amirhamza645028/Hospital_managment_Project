@@ -1,0 +1,2 @@
+hamza,1234,manager
+rahim,4321,doctor

@@ -1,0 +1,95 @@
+ID:001 
+Doctor name: Amirhamza                              date:2025-11-24 
+Pataint Info: rahim <-> Age:30 <-> Gender:male
+ Problem:fever
+Dos:1--> napa - etc - 3t
+Test => 1--> napa - etc - 3t
+Advice => alawys flow rules
+ID:001 
+Doctor name: Amirhamza                              date:2025-11-24 
+Pataint Info: d <-> Age:d <-> Gender:d
+ Problem:dd
+Dos:1--> d -  - d
+Test => 1--> d -  - d
+Advice => sdj
+Doctor name: Amirhamzadate:2025-11-11 Pataint Info: hamza <->32 <->male jorPataint Medichines:['napa - 500mg - sokale', 'fixo - 60mg - sokale', 'serjel - 20mg - night']Dos:1--> napa - 500mg - sokale
+Dos:1--> fixo - 60mg - sokale
+Dos:1--> serjel - 20mg - night
+Pataint Test:['napa - 500mg - sokale', 'fixo - 60mg - sokale', 'serjel - 20mg - night']Test:1--> napa - 500mg - sokale
+Test:1--> fixo - 60mg - sokale
+Test:1--> serjel - 20mg - night
+Advice: to be careful man
+**************************************************
+
+Doctor name: Amirhamzadate:2025-11-12 Pataint Info: Nur <->20 <->Femel loveDos:1--> kiss - Nigth - all Thime
+Dos:2--> again_medichine - agani dos - again time
+Pataint Test:['kiss - Nigth - all Thime', 'again_medichine - agani dos - again time']Test:1--> kiss - Nigth - all Thime
+Test:2--> again_medichine - agani dos - again time
+Advice: to be care_full
+**************************************************
+Doctor name: Amirhamza                    date:2025-11-12 
+Pataint Info: The Hamza <->22 <-> Male Fever
+Dos:1--> Napa - 3time - Morning - Evening - Night
+Pataint Test:['Napa - 3time - Morning - Evening - Night']Test:1--> Napa - 3time - Morning - Evening - Night
+Advice: to be care full
+**************************************************
+Doctor name: Amirhamza                              date:2025-11-13 
+Pataint Info: lalchan <->22 <-> male no problem
+Dos:1--> italyan tk - half time - al time 
+Test => 1--> italyan tk - half time - al time 
+Advice => alawys take it
+**************************************************
+Doctor name: Amirhamza                              date:2025-11-24 
+Pataint Info: Amir <->20 <-> male pain
+Dos:1--> Etorix-10 - 3times - evining
+Test => 1--> Etorix-10 - 3times - evining
+Advice => alawys maintain your rules
+**************************************************
+Doctor name: Amirhamza                              date:2025-11-24 
+ID:002
+Pataint Info: Hamzaaa <-> Age:200 <-> Gender:male
+ Problem:fever
+Dos:1--> tafnil - 3 - Night
+Test => 1--> tafnil - 3 - Night
+Advice => flow rules
+**************************************************
+Doctor name: Amirhamza                              date:2025-11-24 
+ID:003 
+Pataint Info: alif <-> Age:30 <-> Gender:male
+ Problem:dedacs
+Dos:1--> napa - alawys - night
+Test => 1--> napa - alawys - night
+Advice => flow me
+**************************************************
+ID:004 
+Doctor name: Amirhamza                              date:2025-11-24 
+Pataint Info: a <-> Age:b <-> Gender:c
+ Problem:d
+Dos:1--> d - d - d
+Test => 1--> d - d - d
+Advice => d
+**************************************************
+ID:005 
+Doctor name: Amirhamza                              date:2025-11-24 
+Pataint Info: arif <-> Age:20 <-> Gender:male
+ Problem:fever
+Dos:1--> napa - 3t - 3t
+Test => 1--> napa - 3t - 3t
+Advice => alawys flow rules man
+**************************************************
+ID:001 
+Doctor name: Amirhamza                              date:2025-11-24 
+Pataint Info: hamzaaa <-> Age:22 <-> Gender:male
+ Problem:fever
+Dos:1--> tufnil-10 - until - Night
+Test => 1--> tufnil-10 - until - Night
+Advice => Pleace flow the rules man
+**************************************************
+ID:001 
+Doctor name: Amirhamza                              date:2025-11-24 
+Pataint Info: Rahim <-> Age:20 <-> Gender:male
+ Problem:fever
+Dos:1--> napa-500 - until - night
+Test => 1--> napa-500 - until - night
+Advice => Alawys flow rules
+**************************************************
